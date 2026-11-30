@@ -4,19 +4,19 @@ Each topic is covered by **two notebooks**:
 
 | Type | File suffix | Purpose |
 |---|---|---|
-| **Basics** | `_basics.ipynb` | The concept explained in the simplest possible way, using high-level APIs. Fast to run, good for intuition. |
+| **Starter** | `_starter.ipynb` | The concept explained in the simplest possible way, using high-level APIs. Fast to run, good for intuition. |
 | **Deep dive** | `_deep_dive.ipynb` | The same concept rebuilt with real code: the math implemented by hand, every effect measured, no black boxes. |
 
-Read the basics notebook first, then the deep dive to see what is happening underneath.
+Read the starter notebook first, then the deep dive to see what is happening underneath.
 
-**Naming:** `NN_topic_name_basics.ipynb` / `NN_topic_name_deep_dive.ipynb` — two-digit number, lowercase, underscores.
+**Naming:** `NN_topic_name_starter.ipynb` / `NN_topic_name_deep_dive.ipynb` — two-digit number, lowercase, underscores.
 Both notebooks of a topic share the same `NN_topic_name` prefix so they sort together.
 
 ## Index
 
-| # | Topic | Basics | Deep dive | Core ideas |
+| # | Topic | Starter | Deep dive | Core ideas |
 |---|---|---|---|---|
-| 00 | LLM inference fundamentals | ⬜ | [✅](00_llm_inference_fundamentals_deep_dive.ipynb) | Forward pass, manual decode loop, KV cache, prefill vs decode, KV memory math, batching, roofline, sampling |
+| 00 | LLM inference fundamentals | [✅](00_llm_inference_fundamentals_starter.ipynb) | [✅](00_llm_inference_fundamentals_deep_dive.ipynb) | Forward pass, manual decode loop, KV cache, prefill vs decode, KV memory math, batching, roofline, sampling |
 | 01 | KV cache | ⬜ | ⬜ | Cache layouts, MHA vs MQA vs GQA vs MLA, memory fragmentation |
 | 02 | Batching & scheduling | ⬜ | ⬜ | Static vs dynamic vs continuous batching, a toy scheduler |
 | 03 | PagedAttention | ⬜ | ⬜ | Block tables, on-demand allocation, copy-on-write |
@@ -35,7 +35,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 
 ## Conventions for deep-dive notebooks
 
-1. **Title cell** with a Colab badge, a link to its basics companion, and a "section → question it answers" table.
+1. **Title cell** with a Colab badge, a link to its starter companion, and a "section → question it answers" table.
 2. **Setup cell** that runs on CPU; GPU-only cells guarded by a flag (`RUN_VLLM = False`).
 3. **Implement, then measure** — every claim gets code, a number or a plot.
 4. End with **Key takeaways** and **Exercises**.
