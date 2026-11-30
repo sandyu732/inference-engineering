@@ -1,29 +1,23 @@
 # Inference Engineering
 
-Hands-on notes, notebooks and experiments on **LLM inference & serving** — from first principles
-(what a forward pass is, why the KV cache exists) to production engines (**vLLM**, **SGLang**) and
-original research.
+Hands-on notebooks, benchmarks and research on **LLM inference & serving** — from first principles
+(what a forward pass is, why the KV cache exists) to production engines (**vLLM**, **SGLang**),
+and original research on how model precision affects serving.
 
 ## Repository layout
 
 ```
 inference-engineering/
-├── notebook/      # Jupyter labs, numbered from fundamentals → advanced (Colab-ready)
-├── notes/         # Written notes per topic + exported sketches / boards (notes/_assets/)
-├── experiments/   # Reproducible benchmarks: configs, scripts, raw results
-└── paper/         # Research paper: draft, figures, references
+├── notebook/      # Jupyter labs per topic: a basics notebook + a from-scratch deep dive (Colab-ready)
+├── experiments/   # Benchmarks across serving frameworks and parameters: configs, scripts, results
+└── research/      # Research questions, findings and the paper we intend to publish
 ```
 
-| Folder | What goes here | Rule of thumb |
-|---|---|---|
-| [`notebook/`](notebook/) | Executable, self-explanatory labs | Each notebook teaches **one** idea and measures it |
-| [`notes/`](notes/) | My own explanations, derivations, diagrams | Same number as the related notebook |
-| [`experiments/`](experiments/) | Benchmark runs that may feed the paper | Every result has the config + hardware that produced it |
-| [`paper/`](paper/) | Paper draft, figures, bibliography | Figures are generated from `experiments/`, never hand-edited |
-
-## Learning roadmap
-
-See [`notebook/README.md`](notebook/README.md) for the full list and status.
+| Folder | What goes here |
+|---|---|
+| [`notebook/`](notebook/) | Two notebooks per topic: **basics** (the concept in its simplest form, using high-level APIs) and **deep dive** (the same concept implemented with real code and the underlying math, no abstractions) |
+| [`experiments/`](experiments/) | Every inference experiment we run — benchmarking vLLM vs SGLang, engine parameters, hardware, precision — each reproducible from its own config |
+| [`research/`](research/) | The single source of truth for our research and the resulting paper(s) |
 
 ## Running the notebooks
 
